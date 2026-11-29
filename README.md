@@ -63,7 +63,7 @@ A team-built learning app where students test their understanding through intera
 - Students revise their explanation and rerun the same experiment to compare outcomes, exploring concepts such as binary search and force and motion.
 - Selected as one of **8 finalist teams out of 58 teams** at the November 2026 hackathon.
 
-https://uihong-concept-lab.blondehen16.chatgpt.site/#tools
+- [랩노트](https://uihong-concept-lab.blondehen16.chatgpt.site/#tools)
 
 ## 📞 Contact
 
