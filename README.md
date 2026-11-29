@@ -55,10 +55,15 @@ A team research project on how much a camera localizer forgets when it learns a 
 - Used Whisper to turn spoken Korean commands into robot movements, LCD expressions, and audio responses.
 - Wrote Jupyter lessons for students and demonstrated PYBOT at Education Korea 2025.
 
-### 🎓 Personalized Learning Check for Brightspace
+### 🧪 내 설명대로 움직이는 학습 실험실 · Codex Community Hackathon – Seoul
 
-- Built an interactive HTML demo for our HCI team so students could review weekly quiz feedback and flag confusing lecture slides.
-- Connected unresolved chatbot questions to a simulated course discussion board.
+A team-built learning app where students test their understanding through interactive experiments.
+
+- Students describe a concept, select the rules that match their explanation, and compare the resulting simulation with a reference model.
+- Students revise their explanation and rerun the same experiment to compare outcomes, exploring concepts such as binary search and force and motion.
+- Selected as one of **8 finalist teams out of 58 teams** at the November 2026 hackathon.
+
+[View project →](https://github.com/dntmdwns/OpenAI_Hackathon_UIHONG)
 
 ## 📞 Contact
 
