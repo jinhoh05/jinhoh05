@@ -55,7 +55,7 @@ A team research project on how much a camera localizer forgets when it learns a 
 - Used Whisper to turn spoken Korean commands into robot movements, LCD expressions, and audio responses.
 - Wrote Jupyter lessons for students and demonstrated PYBOT at Education Korea 2025.
 
-### 🧪 내 설명대로 움직이는 학습 실험실 · Codex Community Hackathon – Seoul
+### 🧪 랩노트 · Codex Community Hackathon – Seoul
 
 A team-built learning app where students test their understanding through interactive experiments.
 
